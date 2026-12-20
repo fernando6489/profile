@@ -1,324 +1,125 @@
-```markdown
-<!--
-  GitHub Profile README
-  GitHub: fernando6489
-  Autor: Wladimir Vega Herrera
--->
+# 👨‍💻 Perfil Profesional – Wladimir Vega Herrera
 
-<div align="center">
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Perfil-blue?logo=linkedin)](https://www.linkedin.com/in/fernando6489/)
+[![GitHub](https://img.shields.io/badge/GitHub-fernando6489-black?logo=github)](https://github.com/fernando6489)
+![Última edición](https://img.shields.io/badge/Última%20edición-2026--10--04-lightgrey)
 
-# 🦜🐍 Wladimir Vega Herrera
-
-### Estudiante de Desarrollo de Software | Profesional de TI | Entusiasta de Linux y Ciberseguridad
-
-*Desarrollando soluciones, explorando tecnología y aprendiendo cada día.*
-
-<p>
-  <a href="https://github.com/fernando6489">
-    <img src="https://img.shields.io/badge/GitHub-fernando6489-181717?style=for-the-badge&logo=github" alt="GitHub"/>
-  </a>
-  <a href="https://www.linkedin.com/in/fernando6489/">
-    <img src="https://img.shields.io/badge/LinkedIn-Contacto-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:wladimir_nando@hotmail.com">
-    <img src="https://img.shields.io/badge/Correo-Contacto-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo"/>
-  </a>
-</p>
-
-<img src="https://komarev.com/ghpvc/?username=fernando6489&label=VISITAS%20AL%20PERFIL&color=00D9FF&style=flat-square" alt="Visitas al perfil"/>
-
-</div>
+![Chrome Dino](https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/4ff07986208593.5d9a654e92f36.gif)
 
 ---
 
-## 👨‍💻 About Me | Sobre mí
+## 👋 Hola, soy Wladimir
+🎓 Estudiante de Desarrollo de Software
 
-Soy estudiante de Desarrollo de Software y profesional del área de TI, de Quito, Ecuador. Cuento con experiencia en soporte técnico, gestión documental, procesos de digitalización y supervisión de proyectos.
+🛠️ Soporte técnico
 
-Mi trayectoria profesional me ha permitido desarrollar habilidades en resolución de problemas, coordinación de equipos, control de calidad y administración de tecnologías.
+📁 Gestión documental y digitalización
 
-Actualmente estoy ampliando mis conocimientos en desarrollo de software, Java, Spring Boot, React, Angular, Flutter, Dart, entornos Linux y ciberseguridad.
+🧰 Plataformas: DCNet; OnBase; Moodle; DHS; SharePoint
 
-Me gusta aprender nuevas tecnologías, desarrollar soluciones prácticas y mejorar continuamente mis habilidades técnicas.
+🧾 SAP (básico)
 
----
+🛡️ Monitoreo con Wazuh · ISO 27001
 
-## 🎯 What I'm Focused On | En qué estoy enfocado
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 💻 Software Development | Desarrollo de Software
-
-Creación de aplicaciones y aprendizaje de tecnologías modernas de desarrollo.
-
-- Java y programación orientada a objetos
-- Spring Boot
-- React y Angular
-- HTML, CSS y JavaScript
-
-</td>
-<td width="50%" valign="top">
-
-### 🛡️ Linux & Cybersecurity | Linux y Ciberseguridad
-
-Exploración de sistemas Linux, herramientas de seguridad informática y protección de la información.
-
-- Parrot Security OS
-- GNU/Linux y Bash
-- Wazuh
-- ISO/IEC 27001
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 📱 Mobile Development | Desarrollo Móvil
-
-Aprendizaje y desarrollo de aplicaciones móviles utilizando Flutter y Dart.
-
-- Flutter y Dart
-- Android Studio
-- `lib/main.dart`
-- Widgets y desarrollo de interfaces
-
-</td>
-<td width="50%" valign="top">
-
-### 🖥️ IT & Infrastructure | TI e Infraestructura
-
-Aplicación de conocimientos y experiencia en soporte técnico y operaciones de tecnología.
-
-- Mesa de ayuda y soporte técnico
-- Redes y servidores
-- CCTV y virtualización
-- Gestión documental
-
-</td>
-</tr>
-</table>
+⚙️ Enfoque en eficiencia operativa, seguridad de la información y mejora continua 
 
 ---
 
-## 🦜 Linux Environment | Entorno Linux
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050816,100:00BFA6&height=90&section=header&text=PARROT%20SECURITY%20OS&fontSize=28&fontColor=FFFFFF&animation=fadeIn" width="100%"/>
-
-<img src="https://img.shields.io/badge/Sistema-Parrot%20Security-00BFA6?style=for-the-badge&logo=linux&logoColor=white"/>
-<img src="https://img.shields.io/badge/Entorno-GNU%2FLinux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-<img src="https://img.shields.io/badge/Terminal-Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white"/>
-<img src="https://img.shields.io/badge/Seguridad-Wazuh-3B82F6?style=for-the-badge"/>
-
-</div>
-
-```bash
-┌──(fernando㉿parrot)-[~]
-└─$ whoami
-wladimir_vega
-
-└─$ intereses
-desarrollo-de-software
-entornos-linux
-ciberseguridad
-seguridad-de-la-informacion
-automatizacion
-
-└─$ enfoque-actual
-aprender • desarrollar • mejorar
-```
-
-Interesado en administración Linux, fundamentos de ciberseguridad, monitoreo de sistemas y entornos tecnológicos seguros.
+## 📖 Perfil Profesional
+Profesional con experiencia en soporte técnico, gestión documental y administración de plataformas TI.  
+Especialista en mantenimiento preventivo y correctivo de equipos, supervisión de sistemas de CCTV y atención a usuarios.  
+Trayectoria en entornos corporativos y bancarios, aplicando normas **ISO** y buenas prácticas de **ciberseguridad**.  
+Con conocimientos básicos en **SAP** para gestión documental y procesos.  
 
 ---
 
-## 🧰 Technology Stack | Tecnologías
+## 💼 Experiencia Laboral
 
-### Programming & Development | Programación y desarrollo
+### Supervisor de Proyectos – **Filestorage S.A.**  
+📅 Ago 2025 – Ene 2026  
+- Coordinación operativa del proceso de digitalización de papeletas bancarias.  
+- Supervisión de escaneo, indexación y control de calidad.  
+- Administración de la plataforma **DCNet, OnBase**.  
+- Producción de informes y gestión documental.  
+- Identificación de oportunidades de mejora en procesos.  
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=java,spring,react,angular,html,css,js,flutter,dart&theme=dark" />
-</p>
+### Help Desk 1 – **Filestorage S.A.**  
+📅 Ene 2025 – Jul 2025  
+- Mantenimiento preventivo y correctivo de equipos informáticos y redes.  
+- Resolución de incidencias y soporte a usuarios.  
+- Monitoreo de servidores físicos y virtuales.  
+- Supervisión de sistemas de CCTV.  
+- Administración de plataforma educativa **Moodle**.  
 
-### Databases | Bases de datos
+### Líder de Proyecto – **Consorcio MEB**  
+📅 Oct 2024 – Ene 2025  
+- Coordinación de digitalización documental para ARCA Ecuador.  
+- Manejo de gestores documentales: **OnBase, SharePoint**.  
+- Supervisión de equipos de escaneo y archivo digital.  
+- Producción de informes y presentaciones a la dirección.  
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb&theme=dark" />
-</p>
+### Supervisor de Proyectos – **Filestorage S.A.**  
+📅 Ene 2018 – Dic 2024  
+- Coordinación de proyectos de digitalización documental.  
+- Supervisión de equipos y control de calidad.  
+- Elaboración de informes de avance y reportes mensuales.  
 
-### Tools & IDEs | Herramientas y entornos de desarrollo
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=vscode,idea,netbeans,androidstudio,git,github,docker&theme=dark" />
-</p>
-
-### Operating Systems & Scripting | Sistemas operativos y automatización
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=linux,bash,powershell,windows&theme=dark" />
-</p>
-
-### IT, Security & Enterprise Platforms | TI, seguridad y plataformas empresariales
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Parrot%20OS-00BFA6?style=flat-square&logo=linux&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Wazuh-3B82F6?style=flat-square"/>
-  <img src="https://img.shields.io/badge/ISO%2027001-Seguridad%20de%20la%20Informacion-1D4ED8?style=flat-square"/>
-  <img src="https://img.shields.io/badge/OnBase-Gestion%20Documental-64748B?style=flat-square"/>
-  <img src="https://img.shields.io/badge/SharePoint-Gestion%20Documental-0078D4?style=flat-square&logo=microsoftsharepoint&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Power%20BI-Analisis%20de%20Datos-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Moodle-Plataforma%20Educativa-F98012?style=flat-square&logo=moodle&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SAP-Conocimientos%20Basicos-0FA3E8?style=flat-square&logo=sap&logoColor=white"/>
-</p>
+### Indexador – **Seventeenmile S.A.**  
+📅 Mar 2013 – Dic 2017  
+- Gestión documental y digitalización.  
+- Control de calidad en procesos de indexación.  
 
 ---
 
-## 💼 Professional Experience | Experiencia Profesional
-
-### Supervisor de Proyectos — Filestorage S.A.
-
-**Agosto 2025 – Enero 2026**
-
-- Coordinación de proyectos de digitalización de documentación bancaria y papeletas.
-- Supervisión de procesos de escaneo, indexación y control de calidad.
-- Manejo de plataformas DCNet y OnBase.
-- Elaboración de informes operativos y apoyo en la mejora de procesos.
-
-### Help Desk I — Filestorage S.A.
-
-**Enero 2025 – Julio 2025**
-
-- Soporte técnico y solución de problemas a usuarios.
-- Mantenimiento preventivo y correctivo de equipos informáticos.
-- Apoyo en la administración de servidores físicos y virtuales.
-- Soporte a sistemas de videovigilancia CCTV y plataforma Moodle.
-
-### Líder de Proyecto — Consorcio MEB
-
-**Octubre 2024 – Enero 2025**
-
-- Coordinación de actividades de digitalización documental para ARCA Ecuador.
-- Trabajo con plataformas OnBase y SharePoint.
-- Supervisión de equipos de escaneo y flujos de procesamiento documental.
-- Elaboración de informes de avance del proyecto.
-
-### Supervisor de Proyectos — Filestorage S.A.
-
-**Enero 2018 – Diciembre 2024**
-
-- Coordinación de proyectos de digitalización documental y equipos operativos.
-- Supervisión de productividad, calidad de indexación y cumplimiento de entregables.
-- Seguimiento de procesos y elaboración de informes de gestión.
-- Control de calidad y optimización de flujos de trabajo.
-
-### Indexador Documental — Seventeenmile S.A.
-
-**Marzo 2013 – Diciembre 2017**
-
-- Gestión de procesos de digitalización e indexación documental.
-- Organización de información digital y verificación de calidad.
-- Apoyo en procesos de gestión documental.
+## 🎓 Formación Académica
+- **Instituto Tecnológico Superior Quito Metropolitano**  
+  Carrera: Desarrollo de Software – Cuarto semestre (en curso)
+  
+- **Instituto Tecnológico Superior Policía Nacional**  
+  Ciencias, especialidad Físico Matemático (2007 – 2012)  
 
 ---
 
-## 🎓 Education | Formación Académica
-
-### Desarrollo de Software
-
-**ITSQMET — Instituto Tecnológico Superior Quito Metropolitano**
-
-Cuarto semestre en curso.
-
-### Bachillerato en Ciencias
-
-**Instituto Tecnológico Superior Policía Nacional**
-
-Especialidad: Físico-Matemático.
-
-**2012**
+## 📚 Cursos y Capacitaciones
+- Auditor Interno ISO 27001:2022 – CVS S.A.  
+- Fundamentos Auditor ISO 27001:2022 – Hacker Mentor  
+- Ley de Protección de Datos Personales e ISO 27001 – Progenios  
+- CNNA Introducción a las Redes – Cisco  
+- Transformación Digital y IoT – Academia Cisco  
+- Introducción a la Ciberseguridad – Academia Cisco  
+- Power BI – Daxus Latam  
+- Uso Seguro de Medios Informáticos – Academia ESET  
+- Introducción al Desarrollo con IA – ITSQMET  
+- Gestión Documental – Instituto Santafé  
 
 ---
 
-## 📜 Courses & Certifications | Cursos y certificaciones
-
-| Curso / Certificación | Institución |
-|---|---|
-| Auditor Interno ISO 27001:2022 | CVS S.A. |
-| Fundamentos de Auditor ISO 27001:2022 | Hacker Mentor |
-| Ley de Protección de Datos Personales e ISO 27001 | Progenios |
-| CCNA / Introducción a Redes | Cisco |
-| Transformación Digital e IoT | Cisco |
-| Introducción a la Ciberseguridad | Cisco |
-| Power BI | Daxus Latam |
-| Uso Seguro de Medios Informáticos | ESET |
-| Introducción al Desarrollo con IA | ITSQMET |
-| Gestión Documental | Instituto Santafé |
+## 🛠️ Habilidades Técnicas
+- **Lenguajes y desarrollo:** Java (POO), Spring Boot, React, Angular, HTML, CSS
+- **Bases de datos:** MySQL, PostgreSQL, MongoDB
+- **Herramientas de desarrollo:** VS Code, IntelliJ IDEA, NetBeans, Android Studio, DBeaver, Git/GitHub, Docker
+- **Herramientas empresariales:** Microsoft Office, SharePoint, Power BI, Canva, SAP
+- **Gestores documentales:** OnBase, OpenKM, DCNet, DHS
+- **Seguridad y monitoreo:** Wazuh, ISO 27001
+- **Plataformas educativas:** Moodle
 
 ---
 
-## 📊 GitHub Analytics | Estadísticas de GitHub
-
-<div align="center">
-
-<a href="https://github.com/fernando6489">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=fernando6489&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Estadísticas de GitHub"/>
-</a>
-
-<a href="https://github.com/fernando6489">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fernando6489&layout=compact&theme=tokyonight&hide_border=true" alt="Lenguajes más utilizados"/>
-</a>
-
-<a href="https://github.com/fernando6489">
-  <img width="70%" src="https://streak-stats.demolab.com?user=fernando6489&theme=tokyonight&hide_border=true" alt="Actividad de GitHub"/>
-</a>
-
-</div>
+## 🌍 Idiomas
+- Español: **Nativo**  
+- Inglés: **A2 (básico)**  
 
 ---
 
-## 🌎 Languages | Idiomas
+## 🤝 Contacto
+✉️ Email: wladimir_nando@hotmail.com
 
-- **Español:** Nativo.
-- **Inglés:** A2 – Básico.
+📞 Teléfono: +593 98770 1659
 
----
+🔗 LinkedIn: https://www.linkedin.com/in/fernando6489/
 
-## 🤝 Let's Connect | Conectemos
-
-<div align="center">
-
-Siempre estoy dispuesto a aprender, compartir conocimientos y conectar con personas interesadas en desarrollo de software, tecnología de la información y ciberseguridad.
-
-<br/>
-
-<a href="https://github.com/fernando6489">
-  <img src="https://img.shields.io/badge/GitHub-fernando6489-181717?style=for-the-badge&logo=github"/>
-</a>
-
-<a href="https://www.linkedin.com/in/fernando6489/">
-  <img src="https://img.shields.io/badge/LinkedIn-Wladimir%20Vega-0A66C2?style=for-the-badge&logo=linkedin"/>
-</a>
-
-<a href="mailto:wladimir_nando@hotmail.com">
-  <img src="https://img.shields.io/badge/Correo-wladimir__nando%40hotmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-**📍 Quito, Ecuador**
-
-</div>
+🐙 GitHub: https://github.com/fernando6489
 
 ---
 
-<div align="center">
-
-### 💡 Keep learning. Keep building. Keep evolving.
-
-### 💡 Sigue aprendiendo. Sigue creando. Sigue evolucionando.
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:102A43,100:050816&height=120&section=footer" width="100%"/>
-
-</div>
-```
+Credits: Adaptado por @fernando6489
