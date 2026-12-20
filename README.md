@@ -1,125 +1,212 @@
-# 👨‍💻 Perfil Profesional – Wladimir Vega Herrera
+# 👨‍💻 Wladimir Vega Herrera
+### Software Development Student | IT Support | Document Management | Cybersecurity
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Perfil-blue?logo=linkedin)](https://www.linkedin.com/in/fernando6489/)
-[![GitHub](https://img.shields.io/badge/GitHub-fernando6489-black?logo=github)](https://github.com/fernando6489)
-![Última edición](https://img.shields.io/badge/Última%20edición-2026--10--04-lightgrey)
+<p align="center">
+  <a href="https://www.linkedin.com/in/fernando6489/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/fernando6489">
+    <img src="https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
-![Chrome Dino](https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/4ff07986208593.5d9a654e92f36.gif)
-
----
-
-## 👋 Hola, soy Wladimir
-🎓 Estudiante de Desarrollo de Software
-
-🛠️ Soporte técnico
-
-📁 Gestión documental y digitalización
-
-🧰 Plataformas: DCNet; OnBase; Moodle; DHS; SharePoint
-
-🧾 SAP (básico)
-
-🛡️ Monitoreo con Wazuh · ISO 27001
-
-⚙️ Enfoque en eficiencia operativa, seguridad de la información y mejora continua 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=2F81F7&center=true&vCenter=true&width=650&lines=Desarrollo+de+Software;Soporte+T%C3%A9cnico+e+Infraestructura+TI;Gesti%C3%B3n+Documental+y+Digitalizaci%C3%B3n;Seguridad+de+la+Informaci%C3%B3n" />
+</p>
 
 ---
 
-## 📖 Perfil Profesional
-Profesional con experiencia en soporte técnico, gestión documental y administración de plataformas TI.  
-Especialista en mantenimiento preventivo y correctivo de equipos, supervisión de sistemas de CCTV y atención a usuarios.  
-Trayectoria en entornos corporativos y bancarios, aplicando normas **ISO** y buenas prácticas de **ciberseguridad**.  
-Con conocimientos básicos en **SAP** para gestión documental y procesos.  
+## 👋 Sobre mí
+
+Soy estudiante de **Desarrollo de Software** con experiencia en entornos corporativos y bancarios, especializado en soporte técnico, gestión documental, digitalización y supervisión de proyectos tecnológicos.
+
+A lo largo de mi trayectoria he participado en la coordinación de equipos de trabajo, administración de plataformas empresariales, control de calidad documental y resolución de incidencias tecnológicas.
+
+Actualmente estoy fortaleciendo mis conocimientos en desarrollo de software, programación orientada a objetos, desarrollo backend y frontend, bases de datos y ciberseguridad.
+
+Me interesa integrar la tecnología, la automatización y las buenas prácticas de seguridad para desarrollar soluciones que optimicen procesos y aporten valor a las organizaciones.
+
+### 🎯 Áreas de interés
+- Desarrollo de aplicaciones y soluciones empresariales.
+- Backend y frontend development.
+- Administración de sistemas e infraestructura TI.
+- Ciberseguridad y seguridad de la información.
+- Gestión documental y transformación digital.
+- Automatización y optimización de procesos.
 
 ---
 
-## 💼 Experiencia Laboral
+## 💼 Experiencia profesional
 
-### Supervisor de Proyectos – **Filestorage S.A.**  
-📅 Ago 2025 – Ene 2026  
-- Coordinación operativa del proceso de digitalización de papeletas bancarias.  
-- Supervisión de escaneo, indexación y control de calidad.  
-- Administración de la plataforma **DCNet, OnBase**.  
-- Producción de informes y gestión documental.  
-- Identificación de oportunidades de mejora en procesos.  
+### Supervisor de Proyectos | Filestorage S.A.
+**Agosto 2025 – Enero 2026**
+- Coordinación operativa de proyectos de digitalización de documentación bancaria.
+- Supervisión de procesos de escaneo, indexación y control de calidad.
+- Administración de plataformas documentales DCNet y OnBase.
+- Elaboración de informes de producción y seguimiento de indicadores.
+- Identificación de oportunidades de mejora y optimización operativa.
 
-### Help Desk 1 – **Filestorage S.A.**  
-📅 Ene 2025 – Jul 2025  
-- Mantenimiento preventivo y correctivo de equipos informáticos y redes.  
-- Resolución de incidencias y soporte a usuarios.  
-- Monitoreo de servidores físicos y virtuales.  
-- Supervisión de sistemas de CCTV.  
-- Administración de plataforma educativa **Moodle**.  
+### Help Desk I | Filestorage S.A.
+**Enero 2025 – Julio 2025**
+- Soporte técnico de hardware, software y redes.
+- Mantenimiento preventivo y correctivo de equipos informáticos.
+- Atención y resolución de incidencias de usuarios.
+- Monitoreo de servidores físicos y virtuales.
+- Supervisión de sistemas de videovigilancia CCTV.
+- Administración y soporte de la plataforma Moodle.
 
-### Líder de Proyecto – **Consorcio MEB**  
-📅 Oct 2024 – Ene 2025  
-- Coordinación de digitalización documental para ARCA Ecuador.  
-- Manejo de gestores documentales: **OnBase, SharePoint**.  
-- Supervisión de equipos de escaneo y archivo digital.  
-- Producción de informes y presentaciones a la dirección.  
+### Líder de Proyecto | Consorcio MEB
+**Octubre 2024 – Enero 2025**
+- Coordinación de procesos de digitalización documental para ARCA Ecuador.
+- Administración y utilización de gestores documentales OnBase y SharePoint.
+- Supervisión de equipos de escaneo y procesamiento documental.
+- Elaboración de informes de gestión y presentaciones ejecutivas.
+- Seguimiento de actividades y cumplimiento de objetivos del proyecto.
 
-### Supervisor de Proyectos – **Filestorage S.A.**  
-📅 Ene 2018 – Dic 2024  
-- Coordinación de proyectos de digitalización documental.  
-- Supervisión de equipos y control de calidad.  
-- Elaboración de informes de avance y reportes mensuales.  
+### Supervisor de Proyectos | Filestorage S.A.
+**Enero 2018 – Diciembre 2024**
+- Supervisión y coordinación de proyectos de digitalización documental.
+- Gestión de equipos operativos y distribución de actividades.
+- Control de calidad de imágenes, documentos e información indexada.
+- Elaboración de informes de producción y reportes mensuales.
+- Seguimiento de procesos y mejora continua.
 
-### Indexador – **Seventeenmile S.A.**  
-📅 Mar 2013 – Dic 2017  
-- Gestión documental y digitalización.  
-- Control de calidad en procesos de indexación.  
-
----
-
-## 🎓 Formación Académica
-- **Instituto Tecnológico Superior Quito Metropolitano**  
-  Carrera: Desarrollo de Software – Cuarto semestre (en curso)
-  
-- **Instituto Tecnológico Superior Policía Nacional**  
-  Ciencias, especialidad Físico Matemático (2007 – 2012)  
+### Indexador | Seventeenmile S.A.
+**Marzo 2013 – Diciembre 2017**
+- Digitalización, clasificación e indexación de documentos.
+- Validación de información y control de calidad documental.
+- Gestión de archivos digitales y cumplimiento de procedimientos operativos.
 
 ---
 
-## 📚 Cursos y Capacitaciones
-- Auditor Interno ISO 27001:2022 – CVS S.A.  
-- Fundamentos Auditor ISO 27001:2022 – Hacker Mentor  
-- Ley de Protección de Datos Personales e ISO 27001 – Progenios  
-- CNNA Introducción a las Redes – Cisco  
-- Transformación Digital y IoT – Academia Cisco  
-- Introducción a la Ciberseguridad – Academia Cisco  
-- Power BI – Daxus Latam  
-- Uso Seguro de Medios Informáticos – Academia ESET  
-- Introducción al Desarrollo con IA – ITSQMET  
-- Gestión Documental – Instituto Santafé  
+## 🛠️ Tecnologías y herramientas
+
+### 💻 Desarrollo de software
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,spring,react,angular,html,css,js" />
+</p>
+
+- Java y Programación Orientada a Objetos.
+- Spring Boot.
+- React y Angular.
+- HTML5, CSS3 y JavaScript.
+
+### 🗄️ Bases de datos
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb" />
+</p>
+
+- MySQL.
+- PostgreSQL.
+- MongoDB.
+- DBeaver.
+
+### ⚙️ Herramientas y entornos de desarrollo
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,docker,vscode,idea,androidstudio" />
+</p>
+
+- Git y GitHub.
+- Visual Studio Code.
+- IntelliJ IDEA.
+- NetBeans.
+- Android Studio.
+- Docker.
+
+### 🔐 Ciberseguridad e infraestructura TI
+
+- Wazuh – Monitoreo y seguridad de endpoints.
+- ISO/IEC 27001:2022 – Seguridad de la información.
+- Cisco Networking Academy – Fundamentos de redes.
+- Mantenimiento de equipos y soporte técnico.
+- Monitoreo de servidores y sistemas CCTV.
+
+### 🏢 Plataformas empresariales
+
+- Gestión documental: OnBase, DCNet, OpenKM y DHS.
+- Colaboración: Microsoft SharePoint.
+- ERP: SAP (nivel básico).
+- Business Intelligence: Power BI.
+- Plataformas educativas: Moodle.
+- Productividad: Microsoft Office.
 
 ---
 
-## 🛠️ Habilidades Técnicas
-- **Lenguajes y desarrollo:** Java (POO), Spring Boot, React, Angular, HTML, CSS
-- **Bases de datos:** MySQL, PostgreSQL, MongoDB
-- **Herramientas de desarrollo:** VS Code, IntelliJ IDEA, NetBeans, Android Studio, DBeaver, Git/GitHub, Docker
-- **Herramientas empresariales:** Microsoft Office, SharePoint, Power BI, Canva, SAP
-- **Gestores documentales:** OnBase, OpenKM, DCNet, DHS
-- **Seguridad y monitoreo:** Wazuh, ISO 27001
-- **Plataformas educativas:** Moodle
+## 🎓 Formación académica
+
+**Instituto Tecnológico Superior Quito Metropolitano (ITSQMET)**
+
+- Tecnología Superior en Desarrollo de Software.
+- Cuarto semestre – En curso.
+
+**Instituto Tecnológico Superior Policía Nacional**
+
+- Bachillerato en Ciencias.
+- Especialidad Físico-Matemático (2007–2012).
 
 ---
 
-## 🌍 Idiomas
-- Español: **Nativo**  
-- Inglés: **A2 (básico)**  
+## 📚 Certificaciones y capacitaciones
+
+| Formación | Institución |
+|---|---|
+| Auditor Interno ISO 27001:2022 | CVS S.A. |
+| Fundamentos de Auditor ISO 27001:2022 | Hacker Mentor |
+| Ley de Protección de Datos Personales e ISO 27001 | Progenios |
+| Introducción a las Redes (CCNA) | Cisco Networking Academy |
+| Transformación Digital e IoT | Cisco Networking Academy |
+| Introducción a la Ciberseguridad | Cisco Networking Academy |
+| Power BI | Daxus Latam |
+| Uso Seguro de Medios Informáticos | ESET |
+| Introducción al Desarrollo con IA | ITSQMET |
+| Gestión Documental | Instituto Santafé |
 
 ---
 
-## 🤝 Contacto
-✉️ Email: wladimir_nando@hotmail.com
+## 🌐 Idiomas
 
-📞 Teléfono: +593 98770 1659
-
-🔗 LinkedIn: https://www.linkedin.com/in/fernando6489/
-
-🐙 GitHub: https://github.com/fernando6489
+- Español: Nativo.
+- Inglés: A2 – Básico.
 
 ---
 
-Credits: Adaptado por @fernando6489
+## 📊 Mi enfoque profesional
+
+| Área | Enfoque |
+|---|---|
+| Desarrollo | Construcción de aplicaciones y soluciones de software |
+| Infraestructura TI | Soporte, mantenimiento y monitoreo |
+| Gestión documental | Digitalización, indexación y administración documental |
+| Ciberseguridad | Monitoreo, controles y buenas prácticas de seguridad |
+| Gestión de proyectos | Coordinación, supervisión y mejora de procesos |
+
+---
+
+## 📬 Contacto
+
+<p align="left">
+  <a href="mailto:wladimir_nando@hotmail.com">
+    <img src="https://img.shields.io/badge/Email-Contactar-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/fernando6489/">
+    <img src="https://img.shields.io/badge/LinkedIn-Perfil-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/fernando6489">
+    <img src="https://img.shields.io/badge/GitHub-Repositorios-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+📍 Quito, Ecuador
+
+---
+
+<p align="center">
+  <i>"La tecnología evoluciona constantemente; aprender, adaptarse y mejorar es parte del camino."</i>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=fernando6489&label=Visitas%20al%20perfil&color=blue&style=flat" />
+</p>
