@@ -1,29 +1,59 @@
 <div align="center">
 
-# 👨‍💻 Wladimir Vega Herrera
+<!-- 🐉 IDENTIDAD PROFESIONAL -->
 
-### 💻 Desarrollo de Software | 🛠️ Soporte TI
-### 🔐 Ciberseguridad | 📊 Gestión de Proyectos
+<h1>
+  <img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/kali-linux/default.svg" width="42" alt="Kali Linux"/>
+  Wladimir Vega Herrera
+ <img
+    src="https://cdn.jsdelivr.net/gh/lukas-w/font-logos@master/vectors/parrot.svg" width="38" alt="Parrot OS"/>
+</h1>
 
-<br>
+<!-- 💻 PRESENTACIÓN ANIMADA -->
 
-<!-- 💻 Presentación animada -->
-<img
-  src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=0078D4&center=true&vCenter=true&width=550&lines=Desarrollador+de+Software+en+formacion;Soporte+Tecnico+e+Infraestructura+TI;Ciberseguridad+y+Seguridad+Informatica;Gestion+de+Proyectos+Tecnologicos"
-  alt="Especialidades profesionales animadas"
-/>
+<p align="center">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=3000&pause=1000&color=0078D4&center=true&vCenter=true&width=570&height=55&lines=Soporte+Tecnico+e+Infraestructura+TI;Desarrollador+de+Software+en+formacion;Gestion+de+Proyectos+Tecnologicos;Ciberseguridad+y+Seguridad+Informatica"
+    alt="Presentación profesional animada"
+  />
+</p>
 
-<br>
+<!-- 🎓 INFORMACIÓN ACADÉMICA -->
 
-🎓 **Estudiante de Desarrollo de Software**
+<p align="center">
+  🎓 <strong>Estudiante de Desarrollo de Software</strong>
+  <br>
+  📍 Quito, Ecuador 🇪🇨
+</p>
 
-📍 Quito, Ecuador 🇪🇨
+<!-- 🔗 REDES PROFESIONALES -->
 
-<img src="https://komarev.com/ghpvc/?username=fernando6489&label=Visitas+al+perfil&color=0078D4&style=flat-square" alt="Visitas al perfil"/>
+<p align="center">
+
+  <a href="https://www.linkedin.com/in/fernando6489/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+
+  <a href="https://github.com/fernando6489">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+
+  <a href="mailto:wladimir_nando@hotmail.com">
+    <img src="https://img.shields.io/badge/Outlook-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Correo electrónico"/>
+  </a>
+
+</p>
+
+<!-- 👁️ VISITAS AL PERFIL -->
+
+<p align="center">
+  <img
+    src="https://komarev.com/ghpvc/?username=fernando6489&label=Visitas+al+perfil&color=0078D4&style=flat-square"
+    alt="Visitas al perfil"
+  />
+</p>
 
 </div>
-
----
 
 ## 👋 Hola, soy @fernando6489
 
@@ -307,7 +337,9 @@ Continuar desarrollando mi carrera en el sector tecnológico, integrando mi expe
 
 <p align="center">
   📍 Quito, Ecuador 🇪🇨 <br>
-  ✉️ wladimir_nando@hotmail.com <br>
+  ✉️ <a href="mailto:wladimir_nando@hotmail.com">
+    wladimir_nando@hotmail.com
+  </a>
 </p>
 
 ---
