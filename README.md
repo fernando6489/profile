@@ -6,9 +6,6 @@
 
 <div align="center">
 
-<!-- Mascotas: Parrot OS + Ciberseguridad -->
-<img src="assets/parrot-snake-banner.png" width="100%" alt="Loro y serpiente - Identidad visual de Wladimir Vega"/>
-
 # 🦜 Wladimir Vega Herrera
 
 ### Estudiante de Desarrollo de Software | Profesional de TI | Entusiasta de Linux y Ciberseguridad
