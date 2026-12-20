@@ -1,19 +1,19 @@
- 
+```markdown
 <!--
   GitHub Profile README
   GitHub: fernando6489
-  Author: Wladimir Vega Herrera
+  Autor: Wladimir Vega Herrera
 -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,45:102A43,100:00D9FF&height=220&section=header&text=%40fernando6489&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Software%20Development%20%7C%20Linux%20%7C%20Cybersecurity&descAlignY=58&descSize=16" width="100%" />
+<!-- Mascotas: Parrot OS + Ciberseguridad -->
+<img src="assets/parrot-snake-banner.png" width="100%" alt="Loro y serpiente - Identidad visual de Wladimir Vega"/>
 
 # 🦜 Wladimir Vega Herrera
 
-### Software Development Student | IT Professional | Linux & Cybersecurity Enthusiast
+### Estudiante de Desarrollo de Software | Profesional de TI | Entusiasta de Linux y Ciberseguridad
 
-*Building solutions, exploring technology and learning every day.*  
 *Desarrollando soluciones, explorando tecnología y aprendiendo cada día.*
 
 <p>
@@ -21,14 +21,14 @@
     <img src="https://img.shields.io/badge/GitHub-fernando6489-181717?style=for-the-badge&logo=github" alt="GitHub"/>
   </a>
   <a href="https://www.linkedin.com/in/fernando6489/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LinkedIn-Contacto-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
   </a>
   <a href="mailto:wladimir_nando@hotmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+    <img src="https://img.shields.io/badge/Correo-Contacto-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo"/>
   </a>
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=fernando6489&label=PROFILE%20VIEWS&color=00D9FF&style=flat-square" alt="Profile views"/>
+<img src="https://komarev.com/ghpvc/?username=fernando6489&label=VISITAS%20AL%20PERFIL&color=00D9FF&style=flat-square" alt="Visitas al perfil"/>
 
 </div>
 
@@ -52,28 +52,24 @@ Me gusta aprender nuevas tecnologías, desarrollar soluciones prácticas y mejor
 <tr>
 <td width="50%" valign="top">
 
-### 💻 Software Development
-**Desarrollo de Software**
+### 💻 Software Development | Desarrollo de Software
 
-Creating applications and learning modern development technologies.  
-Creación de aplicaciones y aprendizaje de tecnologías modernas.
+Creación de aplicaciones y aprendizaje de tecnologías modernas de desarrollo.
 
-- Java & Object-Oriented Programming
+- Java y programación orientada a objetos
 - Spring Boot
-- React & Angular
-- HTML, CSS & JavaScript
+- React y Angular
+- HTML, CSS y JavaScript
 
 </td>
 <td width="50%" valign="top">
 
-### 🛡️ Linux & Cybersecurity
-**Linux y Ciberseguridad**
+### 🛡️ Linux & Cybersecurity | Linux y Ciberseguridad
 
-Exploring Linux systems, security tools and information protection.  
-Exploración de sistemas Linux, herramientas de seguridad y protección de información.
+Exploración de sistemas Linux, herramientas de seguridad informática y protección de la información.
 
 - Parrot Security OS
-- GNU/Linux & Bash
+- GNU/Linux y Bash
 - Wazuh
 - ISO/IEC 27001
 
@@ -82,30 +78,26 @@ Exploración de sistemas Linux, herramientas de seguridad y protección de infor
 <tr>
 <td width="50%" valign="top">
 
-### 📱 Mobile Development
-**Desarrollo Móvil**
+### 📱 Mobile Development | Desarrollo Móvil
 
-Learning to build mobile applications with Flutter and Dart.  
-Aprendiendo a desarrollar aplicaciones móviles con Flutter y Dart.
+Aprendizaje y desarrollo de aplicaciones móviles utilizando Flutter y Dart.
 
-- Flutter & Dart
+- Flutter y Dart
 - Android Studio
 - `lib/main.dart`
-- Widgets & UI development
+- Widgets y desarrollo de interfaces
 
 </td>
 <td width="50%" valign="top">
 
-### 🖥️ IT & Infrastructure
-**TI e Infraestructura**
+### 🖥️ IT & Infrastructure | TI e Infraestructura
 
-Applying experience in technical support and IT operations.  
-Aplicación de experiencia en soporte técnico y operaciones de TI.
+Aplicación de conocimientos y experiencia en soporte técnico y operaciones de tecnología.
 
-- Help Desk & Technical Support
-- Networks & Servers
-- CCTV & Virtualization
-- Document Management
+- Mesa de ayuda y soporte técnico
+- Redes y servidores
+- CCTV y virtualización
+- Gestión documental
 
 </td>
 </tr>
@@ -119,10 +111,10 @@ Aplicación de experiencia en soporte técnico y operaciones de TI.
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:050816,100:00BFA6&height=90&section=header&text=PARROT%20SECURITY%20OS&fontSize=28&fontColor=FFFFFF&animation=fadeIn" width="100%"/>
 
-<img src="https://img.shields.io/badge/OS-Parrot%20Security-00BFA6?style=for-the-badge&logo=linux&logoColor=white"/>
-<img src="https://img.shields.io/badge/Environment-GNU%2FLinux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-<img src="https://img.shields.io/badge/Shell-Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white"/>
-<img src="https://img.shields.io/badge/Security-Wazuh-3B82F6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Sistema-Parrot%20Security-00BFA6?style=for-the-badge&logo=linux&logoColor=white"/>
+<img src="https://img.shields.io/badge/Entorno-GNU%2FLinux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
+<img src="https://img.shields.io/badge/Terminal-Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white"/>
+<img src="https://img.shields.io/badge/Seguridad-Wazuh-3B82F6?style=for-the-badge"/>
 
 </div>
 
@@ -131,15 +123,15 @@ Aplicación de experiencia en soporte técnico y operaciones de TI.
 └─$ whoami
 wladimir_vega
 
-└─$ interests
-software-development
-linux-environments
-cybersecurity
-information-security
-automation
+└─$ intereses
+desarrollo-de-software
+entornos-linux
+ciberseguridad
+seguridad-de-la-informacion
+automatizacion
 
-└─$ current_focus
-learning • building • improving
+└─$ enfoque-actual
+aprender • desarrollar • mejorar
 ```
 
 Interesado en administración Linux, fundamentos de ciberseguridad, monitoreo de sistemas y entornos tecnológicos seguros.
@@ -166,7 +158,7 @@ Interesado en administración Linux, fundamentos de ciberseguridad, monitoreo de
 <img src="https://skillicons.dev/icons?i=vscode,idea,netbeans,androidstudio,git,github,docker&theme=dark" />
 </p>
 
-### Operating Systems & Scripting | Sistemas operativos y scripting
+### Operating Systems & Scripting | Sistemas operativos y automatización
 
 <p align="left">
 <img src="https://skillicons.dev/icons?i=linux,bash,powershell,windows&theme=dark" />
@@ -177,12 +169,12 @@ Interesado en administración Linux, fundamentos de ciberseguridad, monitoreo de
 <p align="left">
 <img src="https://img.shields.io/badge/Parrot%20OS-00BFA6?style=flat-square&logo=linux&logoColor=white"/>
 <img src="https://img.shields.io/badge/Wazuh-3B82F6?style=flat-square"/>
-<img src="https://img.shields.io/badge/ISO%2027001-Information%20Security-1D4ED8?style=flat-square"/>
-<img src="https://img.shields.io/badge/OnBase-Document%20Management-64748B?style=flat-square"/>
-<img src="https://img.shields.io/badge/SharePoint-Document%20Management-0078D4?style=flat-square&logo=microsoftsharepoint&logoColor=white"/>
-<img src="https://img.shields.io/badge/Power%20BI-Analytics-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
-<img src="https://img.shields.io/badge/Moodle-LMS-F98012?style=flat-square&logo=moodle&logoColor=white"/>
-<img src="https://img.shields.io/badge/SAP-Basic%20Knowledge-0FA3E8?style=flat-square&logo=sap&logoColor=white"/>
+<img src="https://img.shields.io/badge/ISO%2027001-Seguridad%20de%20la%20Informacion-1D4ED8?style=flat-square"/>
+<img src="https://img.shields.io/badge/OnBase-Gestion%20Documental-64748B?style=flat-square"/>
+<img src="https://img.shields.io/badge/SharePoint-Gestion%20Documental-0078D4?style=flat-square&logo=microsoftsharepoint&logoColor=white"/>
+<img src="https://img.shields.io/badge/Power%20BI-Analisis%20de%20Datos-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
+<img src="https://img.shields.io/badge/Moodle-Plataforma%20Educativa-F98012?style=flat-square&logo=moodle&logoColor=white"/>
+<img src="https://img.shields.io/badge/SAP-Conocimientos%20Basicos-0FA3E8?style=flat-square&logo=sap&logoColor=white"/>
 </p>
 
 ---
@@ -190,54 +182,46 @@ Interesado en administración Linux, fundamentos de ciberseguridad, monitoreo de
 ## 💼 Professional Experience | Experiencia Profesional
 
 ### Supervisor de Proyectos — Filestorage S.A.
-**August 2025 – January 2026 | Agosto 2025 – Enero 2026**
 
-- Coordinated document digitization projects involving banking documents and payment records.
-- Supervised scanning, indexing and quality-control processes.
-- Worked with DCNet and OnBase platforms.
-- Prepared operational reports and supported process improvements.
+**Agosto 2025 – Enero 2026**
+
 - Coordinación de proyectos de digitalización de documentación bancaria y papeletas.
-- Supervisión de escaneo, indexación y control de calidad.
-- Uso de plataformas DCNet y OnBase.
+- Supervisión de procesos de escaneo, indexación y control de calidad.
+- Manejo de plataformas DCNet y OnBase.
+- Elaboración de informes operativos y apoyo en la mejora de procesos.
 
 ### Help Desk I — Filestorage S.A.
-**January 2025 – July 2025 | Enero 2025 – Julio 2025**
 
-- Provided technical support and troubleshooting for users.
-- Performed preventive and corrective maintenance.
-- Supported physical and virtual servers, CCTV systems and Moodle.
-- Brindé soporte técnico y solución de problemas a usuarios.
-- Realicé mantenimiento preventivo y correctivo.
-- Apoyé la administración de servidores físicos y virtuales, CCTV y Moodle.
+**Enero 2025 – Julio 2025**
 
-### Project Leader — Consorcio MEB
-**October 2024 – January 2025 | Octubre 2024 – Enero 2025**
+- Soporte técnico y solución de problemas a usuarios.
+- Mantenimiento preventivo y correctivo de equipos informáticos.
+- Apoyo en la administración de servidores físicos y virtuales.
+- Soporte a sistemas de videovigilancia CCTV y plataforma Moodle.
 
-- Coordinated document digitization activities for ARCA Ecuador.
-- Worked with OnBase and SharePoint.
-- Supervised scanning equipment and document-processing workflows.
-- Prepared project progress reports.
+### Líder de Proyecto — Consorcio MEB
+
+**Octubre 2024 – Enero 2025**
+
 - Coordinación de actividades de digitalización documental para ARCA Ecuador.
-- Trabajo con OnBase y SharePoint.
+- Trabajo con plataformas OnBase y SharePoint.
 - Supervisión de equipos de escaneo y flujos de procesamiento documental.
+- Elaboración de informes de avance del proyecto.
 
-### Project Supervisor — Filestorage S.A.
-**January 2018 – December 2024 | Enero 2018 – Diciembre 2024**
+### Supervisor de Proyectos — Filestorage S.A.
 
-- Coordinated document digitization projects and operational teams.
-- Supervised productivity, indexing quality and project deliverables.
-- Monitored workflows and prepared management reports.
-- Coordinación de proyectos de digitalización y equipos operativos.
-- Supervisión de productividad, calidad de indexación y entregables.
-- Seguimiento de procesos y elaboración de informes.
+**Enero 2018 – Diciembre 2024**
 
-### Document Indexer — Seventeenmile S.A.
-**March 2013 – December 2017 | Marzo 2013 – Diciembre 2017**
+- Coordinación de proyectos de digitalización documental y equipos operativos.
+- Supervisión de productividad, calidad de indexación y cumplimiento de entregables.
+- Seguimiento de procesos y elaboración de informes de gestión.
+- Control de calidad y optimización de flujos de trabajo.
 
-- Managed document digitization and indexing activities.
-- Organized digital information and verified document quality.
-- Supported document-management workflows.
-- Gestión de digitalización e indexación documental.
+### Indexador Documental — Seventeenmile S.A.
+
+**Marzo 2013 – Diciembre 2017**
+
+- Gestión de procesos de digitalización e indexación documental.
 - Organización de información digital y verificación de calidad.
 - Apoyo en procesos de gestión documental.
 
@@ -245,15 +229,17 @@ Interesado en administración Linux, fundamentos de ciberseguridad, monitoreo de
 
 ## 🎓 Education | Formación Académica
 
-### Software Development | Desarrollo de Software
+### Desarrollo de Software
+
 **ITSQMET — Instituto Tecnológico Superior Quito Metropolitano**
 
-Fourth semester in progress | Cuarto semestre en curso.
+Cuarto semestre en curso.
 
-### High School Diploma | Bachillerato en Ciencias
+### Bachillerato en Ciencias
+
 **Instituto Tecnológico Superior Policía Nacional**
 
-Specialization: Physics and Mathematics | Especialidad: Físico-Matemático.
+Especialidad: Físico-Matemático.
 
 **2012**
 
@@ -261,18 +247,18 @@ Specialization: Physics and Mathematics | Especialidad: Físico-Matemático.
 
 ## 📜 Courses & Certifications | Cursos y certificaciones
 
-| Course / Curso | Institution / Institución |
+| Curso / Certificación | Institución |
 |---|---|
-| Internal Auditor ISO 27001:2022 | CVS S.A. |
-| ISO 27001:2022 Auditor Fundamentals | Hacker Mentor |
-| Personal Data Protection Law & ISO 27001 | Progenios |
-| CCNA / Introduction to Networks | Cisco |
-| Digital Transformation & IoT | Cisco |
-| Introduction to Cybersecurity | Cisco |
+| Auditor Interno ISO 27001:2022 | CVS S.A. |
+| Fundamentos de Auditor ISO 27001:2022 | Hacker Mentor |
+| Ley de Protección de Datos Personales e ISO 27001 | Progenios |
+| CCNA / Introducción a Redes | Cisco |
+| Transformación Digital e IoT | Cisco |
+| Introducción a la Ciberseguridad | Cisco |
 | Power BI | Daxus Latam |
-| Secure Use of Computer Media | ESET |
-| Introduction to AI Development | ITSQMET |
-| Document Management | Instituto Santafé |
+| Uso Seguro de Medios Informáticos | ESET |
+| Introducción al Desarrollo con IA | ITSQMET |
+| Gestión Documental | Instituto Santafé |
 
 ---
 
@@ -281,15 +267,15 @@ Specialization: Physics and Mathematics | Especialidad: Físico-Matemático.
 <div align="center">
 
 <a href="https://github.com/fernando6489">
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=fernando6489&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=fernando6489&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Estadísticas de GitHub"/>
 </a>
 
 <a href="https://github.com/fernando6489">
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fernando6489&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fernando6489&layout=compact&theme=tokyonight&hide_border=true" alt="Lenguajes más utilizados"/>
 </a>
 
 <a href="https://github.com/fernando6489">
-<img width="70%" src="https://streak-stats.demolab.com?user=fernando6489&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+<img width="70%" src="https://streak-stats.demolab.com?user=fernando6489&theme=tokyonight&hide_border=true" alt="Actividad de GitHub"/>
 </a>
 
 </div>
@@ -298,8 +284,8 @@ Specialization: Physics and Mathematics | Especialidad: Físico-Matemático.
 
 ## 🌎 Languages | Idiomas
 
-- **Spanish | Español:** Native / Nativo.
-- **English | Inglés:** A2 – Basic / Básico.
+- **Español:** Nativo.
+- **Inglés:** A2 – Básico.
 
 ---
 
@@ -307,7 +293,7 @@ Specialization: Physics and Mathematics | Especialidad: Físico-Matemático.
 
 <div align="center">
 
-Siempre estoy dispuesto a aprender, compartir conocimientos y conectar con personas interesadas en desarrollo de software, TI y ciberseguridad.
+Siempre estoy dispuesto a aprender, compartir conocimientos y conectar con personas interesadas en desarrollo de software, tecnología de la información y ciberseguridad.
 
 <br/>
 
@@ -320,7 +306,7 @@ Siempre estoy dispuesto a aprender, compartir conocimientos y conectar con perso
 </a>
 
 <a href="mailto:wladimir_nando@hotmail.com">
-<img src="https://img.shields.io/badge/Email-wladimir__nando%40hotmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Correo-wladimir__nando%40hotmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 **📍 Quito, Ecuador**
@@ -337,3 +323,4 @@ Siempre estoy dispuesto a aprender, compartir conocimientos y conectar con perso
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:102A43,100:050816&height=120&section=footer" width="100%"/>
 
 </div>
+```
