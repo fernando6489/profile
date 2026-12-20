@@ -7,8 +7,11 @@
 
 <br>
 
-<!-- 🦖 Dinosaurio de Chrome -->
-<img src="./assets/dino.gif" width="250" alt="Dinosaurio de Chrome corriendo"/>
+<!-- 💻 Presentación animada -->
+<img
+  src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=0078D4&center=true&vCenter=true&width=550&lines=Desarrollador+de+Software+en+formacion;Soporte+Tecnico+e+Infraestructura+TI;Ciberseguridad+y+Seguridad+Informatica;Gestion+de+Proyectos+Tecnologicos"
+  alt="Especialidades profesionales animadas"
+/>
 
 <br>
 
