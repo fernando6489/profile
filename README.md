@@ -36,18 +36,6 @@
 
 ## 👨‍💻 About Me | Sobre mí
 
-**EN**
-
-I am a Software Development student and IT professional from Quito, Ecuador, with experience in technical support, document management, digitization processes and project supervision.
-
-My professional background has helped me develop skills in problem-solving, team coordination, quality control and technology management.
-
-I am currently expanding my knowledge in software development, Java, Spring Boot, React, Angular, Flutter, Dart, Linux environments and cybersecurity.
-
-I enjoy learning new technologies, building practical solutions and continuously improving my technical skills.
-
-**ES**
-
 Soy estudiante de Desarrollo de Software y profesional del área de TI, de Quito, Ecuador. Cuento con experiencia en soporte técnico, gestión documental, procesos de digitalización y supervisión de proyectos.
 
 Mi trayectoria profesional me ha permitido desarrollar habilidades en resolución de problemas, coordinación de equipos, control de calidad y administración de tecnologías.
@@ -154,9 +142,7 @@ automation
 learning • building • improving
 ```
 
-**EN:** Interested in Linux administration, cybersecurity fundamentals, system monitoring and secure technology environments.
-
-**ES:** Interesado en administración Linux, fundamentos de ciberseguridad, monitoreo de sistemas y entornos tecnológicos seguros.
+Interesado en administración Linux, fundamentos de ciberseguridad, monitoreo de sistemas y entornos tecnológicos seguros.
 
 ---
 
@@ -321,9 +307,7 @@ Specialization: Physics and Mathematics | Especialidad: Físico-Matemático.
 
 <div align="center">
 
-**EN:** I am always open to learning, sharing knowledge and connecting with people interested in software development, IT and cybersecurity.
-
-**ES:** Siempre estoy dispuesto a aprender, compartir conocimientos y conectar con personas interesadas en desarrollo de software, TI y ciberseguridad.
+Siempre estoy dispuesto a aprender, compartir conocimientos y conectar con personas interesadas en desarrollo de software, TI y ciberseguridad.
 
 <br/>
 
