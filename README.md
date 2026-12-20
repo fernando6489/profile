@@ -5,6 +5,13 @@
 ### 💻 Desarrollo de Software | 🛠️ Soporte TI
 ### 🔐 Ciberseguridad | 📊 Gestión de Proyectos
 
+<br>
+
+<!-- 🦖 Dinosaurio de Chrome -->
+<img src="./assets/dino.gif" width="250" alt="Dinosaurio de Chrome corriendo"/>
+
+<br>
+
 🎓 **Estudiante de Desarrollo de Software**
 
 📍 Quito, Ecuador 🇪🇨
